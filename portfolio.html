@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cybersecurity Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .header-container{
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            gap:25px;
+        }
+
+        .profile{
+            width:180px;
+            height:180px;
+            border-radius:50%;
+            object-fit:cover;
+            border:3px solid #38bdf8;
+}
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background-image: url("https://4kwallpapers.com/images/wallpapers/hacker-laptop-hoodie-modern-malware-cyber-security-5k-2560x1080-1651.jpg");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: #ccd0d8;
+        }
+
+        /* OVERLAY */
+        .overlay {
+            background: rgba(2, 6, 23, 0.88);
+            min-height: 100vh;
+        }
+
+        /* HEADER */
+        header {
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        header h1 {
+            font-size: 42px;
+            color: #38bdf8;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            font-size: 18px;
+            margin-top: 10px;
+            color: #cbd5f5;
+        }
+
+        /* NAVBAR */
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            padding: 15px;
+            background: rgba(2, 6, 23, 0.9);
+            border-top: 1px solid #1e293b;
+            border-bottom: 1px solid #1e293b;
+        }
+
+        nav a {
+            color: #e5e7eb;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        /* SECTIONS */
+        section {
+            margin: 40px auto;
+            width: 85%;
+            padding: 30px;
+            background: rgba(133, 189, 205, 0.167);
+            border-radius: 12px;
+            backdrop-filter: blur(6px);
+            box-shadow: 0 0 20px rgba(56, 189, 248, 0.1);
+        }
+
+        h2 {
+            color: #38bdf8;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #38bdf8;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        p {
+            margin-top: 10px;
+            line-height: 1.8;
+        }
+
+        ul {
+            margin-top: 15px;
+        }
+
+        li {
+            list-style: none;
+            background: rgba(2, 6, 23, 0.8);
+            padding: 12px;
+            margin: 8px 0;
+            border-left: 4px solid #38bdf8;
+        }
+
+        /* GRID */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: rgba(2, 6, 23, 0.95);
+            font-size: 14px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 900px) {
+            .grid {
+                grid-template-columns: 1fr;
+            }
+
+            header h1 {
+                font-size: 34px;
+            }
+        }
+
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            section {
+                width: 92%;
+                padding: 20px;
+            }
+
+            header h1 {
+                font-size: 28px;
+            }
+
+            header p {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+<div class="overlay">
+
+<header class="header-container">
+    <img src="👀.jpg" alt="Ram Prajapat" class="profile">
+
+    <div>
+        <h1>Ram Prajapat</h1>
+        <p>Cybersecurity Enthusiast | Ethical Hacker | B.Tech Student</p>
+    </div>
+</header>
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#tools">Tools</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am a dedicated cybersecurity student with a strong passion for
+        ethical hacking, penetration testing, and securing web applications.
+        I enjoy analyzing systems, identifying vulnerabilities, and learning
+        how attackers think in order to defend against real-world cyber threats.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="grid">
+        <ul>
+            <li>Networking Fundamentals (TCP/IP, DNS, HTTP/HTTPS)</li>
+            <li>Linux & Kali Linux</li>
+            <li>Web Application Security</li>
+            <li>OWASP Top 10</li>
+        </ul>
+        <ul>
+            <li>Ethical Hacking Basics</li>
+            <li>Vulnerability Assessment</li>
+            <li>Basic Cryptography</li>
+            <li>HTML & CSS (Secure Design)</li>
+        </ul>
+    </div>
+</section>
+
+<section id="tools">
+    <h2>Security Tools</h2>
+    <ul>
+        <li>Nmap – Network Scanning & Enumeration</li>
+        <li>Burp Suite – Web Application Testing</li>
+        <li>Whois & WhatWeb – Reconnaissance</li>
+        <li>Metasploit (Basic Knowledge)</li>
+    </ul>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+    <ul>
+        <li>Login Page Vulnerability Testing using Burp Suite</li>
+        <li>Advanced Web Reconnaissance on Target Applications</li>
+        <li>Network Scanning & Enumeration using Nmap</li>
+        <li>Personal Cybersecurity Portfolio Website</li>
+    </ul>
+</section>
+
+<section id="education">
+    <h2>Education</h2>
+    <ul>
+        <li>B.Tech in Computer Engineering (Cybersecurity)</li>
+        <li>Hands-on Labs using Kali Linux</li>
+        <li>Continuous Learning through CTFs & Practice Labs</li>
+    </ul>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Gmail: ramsamodra@gmail.com</p>
+    <p>LinkedIn: linkedin.com/in/ramprajapat</p>
+    <p>GitHub: github.com/ramprajapat</p>
+</section>
+
+<footer>
+    <p>@ 2026 Ram Prajapat | Cybersecurity Portfolio</p>
+</footer>
+
+</div>
+</body>
+</html>
